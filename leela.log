@@ -1,0 +1,282 @@
+Using OpenCL batch size of 5
+Using 10 thread(s).
+RNG seed: 6435498498408230517
+BLAS Core: Barcelona
+Detecting residual layers...v1...256 channels...40 blocks.
+Initializing OpenCL (autodetecting precision).
+Detected 1 OpenCL platforms.
+Platform version: OpenCL 3.0 CUDA 13.0.78
+Platform profile: FULL_PROFILE
+Platform name:    NVIDIA CUDA
+Platform vendor:  NVIDIA Corporation
+Device ID:     0
+Device name:   NVIDIA GeForce RTX 5080
+Device type:   GPU
+Device vendor: NVIDIA Corporation
+Device driver: 581.08
+Device speed:  2640 MHz
+Device cores:  84 CU
+Device score:  1130
+Selected platform: NVIDIA CUDA
+Selected device: NVIDIA GeForce RTX 5080
+with OpenCL 3.0 capability.
+Half precision compute support: No.
+Tensor Core support: Yes.
+OpenCL: using fp16/half or tensor core compute support.
+Loaded existing SGEMM tuning.
+Wavefront/Warp size: 32
+Max workgroup size: 1024
+Max workgroup dimensions: 1024 1024 64 
+Setting max tree size to 3736 MiB and cache size to 415 MiB.
+>>clear_board
+= 
+
+>>komi 7.5
+= 
+
+>>play black D4
+= 
+
+>>play white P16
+= 
+
+>>play black Q4
+= 
+
+Using OpenCL batch size of 5
+Using 10 thread(s).
+RNG seed: 17721733194594163290
+BLAS Core: Barcelona
+Detecting residual layers...v1...256 channels...40 blocks.
+Initializing OpenCL (autodetecting precision).
+Detected 1 OpenCL platforms.
+Platform version: OpenCL 3.0 CUDA 13.0.78
+Platform profile: FULL_PROFILE
+Platform name:    NVIDIA CUDA
+Platform vendor:  NVIDIA Corporation
+Device ID:     0
+Device name:   NVIDIA GeForce RTX 5080
+Device type:   GPU
+Device vendor: NVIDIA Corporation
+Device driver: 581.08
+Device speed:  2640 MHz
+Device cores:  84 CU
+Device score:  1130
+Selected platform: NVIDIA CUDA
+Selected device: NVIDIA GeForce RTX 5080
+with OpenCL 3.0 capability.
+Half precision compute support: No.
+Tensor Core support: Yes.
+OpenCL: using fp16/half or tensor core compute support.
+Loaded existing SGEMM tuning.
+Wavefront/Warp size: 32
+Max workgroup size: 1024
+Max workgroup dimensions: 1024 1024 64 
+Setting max tree size to 3736 MiB and cache size to 415 MiB.
+>>clear_board
+= 
+
+>>komi 7.5
+= 
+
+>>play black D4
+= 
+
+>>play white P16
+= 
+
+>>play black Q4
+= 
+
+123Using OpenCL batch size of 5
+Using 10 thread(s).
+RNG seed: 3150075827427829358
+BLAS Core: Barcelona
+Detecting residual layers...v1...256 channels...40 blocks.
+Initializing OpenCL (autodetecting precision).
+Detected 1 OpenCL platforms.
+Platform version: OpenCL 3.0 CUDA 13.0.78
+Platform profile: FULL_PROFILE
+Platform name:    NVIDIA CUDA
+Platform vendor:  NVIDIA Corporation
+Device ID:     0
+Device name:   NVIDIA GeForce RTX 5080
+Device type:   GPU
+Device vendor: NVIDIA Corporation
+Device driver: 581.08
+Device speed:  2640 MHz
+Device cores:  84 CU
+Device score:  1130
+Selected platform: NVIDIA CUDA
+Selected device: NVIDIA GeForce RTX 5080
+with OpenCL 3.0 capability.
+Half precision compute support: No.
+Tensor Core support: Yes.
+OpenCL: using fp16/half or tensor core compute support.
+Loaded existing SGEMM tuning.
+Wavefront/Warp size: 32
+Max workgroup size: 1024
+Max workgroup dimensions: 1024 1024 64 
+Setting max tree size to 3736 MiB and cache size to 415 MiB.
+>>
+>>
+>>
+>>
+>>clear board
+? unknown command
+
+>>clear_board
+= 
+
+>>komi 7.5
+= 
+
+>>play black D4
+= 
+
+>>play white P16
+= 
+
+>>play black Q4
+= 
+
+>>genmove white
+Thinking at most 37.1 seconds...
+NN eval=0.518594
+Playouts: 5029, Win: 55.18%, PV: D16 R17 R15 Q16 Q15 P17 O16 O17 N16 M18 C3 D3 C4 D5 B6 R11 R4 R5 R3 Q5 P2 O3 P3 O4 S5 S6 S4 P12 R12 Q12 R13 S11 O13 O12 N13
+Playouts: 11017, Win: 55.05%, PV: D16 R17 R15 Q16 Q15 P17 O16 O17 N16 M18 C3 D3 C4 D5 B6 R11 R4 R5 R3 Q5 P2 O3 P12 S5 O2 M3 N2 Q3 Q2 P11 O11
+Playouts: 16559, Win: 54.85%, PV: D16 R17 R15 Q16 Q15 P17 O16 O17 N16 M18 R4 R3 R5 Q3 R8 Q5 C3 D3 C4 D5 B6 R10 P7 Q12 Q6 P14 P15 K4 C7
+Playouts: 21707, Win: 54.76%, PV: D16 R17 R15 Q16 Q15 P17 O16 O17 N16 M18 R4 R3 R5 Q3 R8 Q5 C3 C4 D3 F3 F2 G2 E3 F4 E4 E5 D5 B5 D6 E6 E7 F7 C7 B3 E2 H3 B2 A2 C2 B7 B8 B6 F8 E8 D7
+Playouts: 27565, Win: 54.70%, PV: D16 R17 R15 Q16 Q15 P17 O16 O17 N16 M18 R4 R3 R5 Q3 R8 Q5 C3 C4 D3 F3 F2 G2 E3 F4 E4 E5 D5 B5 D6 E6 E7 F7 C7 B3 E2 H3 B2 A2 C2 B7 B8 B6 F8 E8 D7 G7
+Playouts: 33369, Win: 54.63%, PV: C16 R17 R15 Q16 Q15 P17 O16 O17 N16 M18 Q11 R6 C3 C4 D3 E3 E2 F2 F3 E4 G2 D2 F1 C2 O3 P3 O4 G5 J4 R9 C10 E17 D15 G16 D17 L16 J15 D11 D10 E11
+Playouts: 39140, Win: 54.58%, PV: C16 R17 R15 Q16 Q15 P17 O16 O17 N16 M18 Q11 R6 C6 C5 D6 F4 C10 E16 E17 F17 D17 F16 D14
+Playouts: 44772, Win: 54.54%, PV: C16 R17 R15 Q16 Q15 P17 O16 O17 N16 M18 Q11 R6 C6 C8 C3 C4 D3 E4 B4 B5 B3 B6 F3 E17 D17 E16 C14 R9 O3 P3 O4 G5 D10
+Playouts: 50745, Win: 54.49%, PV: C16 R17 R15 Q16 Q15 P17 O16 O17 N16 M18 Q11 R6 C6 C8 C3 C4 D3 E4 B4 B5 B3 B6 F3 E17 D15 C11 R8 O3 F16 C17 B17
+Playouts: 56415, Win: 54.43%, PV: C16 R17 R15 Q16 Q15 P17 O16 O17 N16 M18 Q11 R6 C6 C8 C3 C4 D3 E4 B4 B5 B3 B6 F3 E17 D15 C11 R8 O3 F16 C17 B17
+Playouts: 62021, Win: 54.40%, PV: C16 R17 R15 Q16 Q15 P17 O16 O17 N16 M18 Q11 R6 C6 C8 C3 C4 D3 E4 B4 B5 B3 B6 F3 E17 D15 C11 R8 O3 F16 C17 B17 B18
+Playouts: 68110, Win: 54.37%, PV: C16 R17 R15 Q16 Q15 P17 O16 O17 N16 M18 Q11 R6 C6 C8 C3 C4 D3 E4 B4 B5 B3 B6 F3 E17 D15 C11 R8 O3 F16 C17 B17 B18 D17
+Playouts: 74286, Win: 54.34%, PV: C16 R17 R15 Q16 Q15 P17 O16 O17 N16 M18 Q11 R6 C6 C8 C3 C4 D3 E4 B4 B5 B3 B6 F3 E17 D17 E16 C14 R9 O3 P3 O4 G5 D10 E9 E10 F9 F10
+Playouts: 80116, Win: 54.31%, PV: C16 R17 R15 Q16 Q15 P17 O16 O17 N16 M18 Q11 R6 C6 C8 C3 C4 D3 E4 B4 B5 B3 B6 F3 E17 D17 E16 C14 R9 O3 P3 O4 G5 D10 E9 E10 F9 F10
+
+ C16 ->   30952 (V: 54.41%) (LCB: 54.32%) (N: 25.85%) PV: C16 R17 R15 Q16 Q15 P17 O16 O17 N16 M18 Q11 R6 C6 C8 C3 C4 D3 E4 B4 B5 B3 B6 F3 E17 D17 E16 C14 R9 O3 P3 O4 G5 D10 E9 E10 F9 F10 G9
+ D16 ->   51235 (V: 54.27%) (LCB: 54.20%) (N: 60.13%) PV: D16 R17 R15 Q16 Q15 P17 O16 O17 N16 M18 R4 R3 R5 Q3 R8 Q5 C3 D3 C4 C6 C5 D5 B6 K4 P7 R7 R6 Q7 Q6 Q8 S7 R9 S8 P6 Q9 P8
+ D17 ->     993 (V: 53.60%) (LCB: 53.09%) (N:  4.74%) PV: D17 R17 R15 Q16 Q15 P17 O16 O17 N16 M18 C3 D3 C4 D5 B6 Q12 R4 R5 R3 Q5 P2 O3 P3 O4 S5
+ R16 ->     963 (V: 53.38%) (LCB: 53.14%) (N:  5.31%) PV: R16 D16 C3 D3 C4 C6 C5 D5 B6 O16 O15 P17 P15 Q17 N16 Q16 Q15 R17 O17 R15 R14 S16 S15 C2 B2 B5 D2 B3 C1 B4 C2 B7
+ C17 ->      24 (V: 53.23%) (LCB: 51.68%) (N:  0.15%) PV: C17 R17 R15 Q16 Q15 P17 O16 O17 N16 M18
+  C3 ->      11 (V: 50.86%) (LCB: 46.83%) (N:  0.04%) PV: C3 C4 D3 F3 F2 R17
+  R3 ->       9 (V: 50.82%) (LCB: 45.20%) (N:  0.05%) PV: R3 Q3 R4 R6 S6 R17
+ R15 ->       5 (V: 50.74%) (LCB: 33.50%) (N:  0.04%) PV: R15 D17 C3 C4 D3
+ E17 ->       2 (V: 49.75%) (LCB:  0.00%) (N:  0.04%) PV: E17 C17
+ R17 ->       2 (V: 47.34%) (LCB:  0.00%) (N:  0.03%) PV: R17 D16
+27.5 average depth, 69 max depth
+69589 non leaf nodes, 1.21 average children
+84197 visits, 27900430 nodes, 84196 playouts, 2265 n/s
+
+= C16
+
+NN eval=0.447001
+
+ R17 ->   54220 (V: 45.82%) (LCB: 45.75%) (N: 71.85%) PV: R17 R15 Q16 Q15 P17 O16 O17 N16 M18 Q11 R6 C6 C8 C3 C4 D3 E4 B4 B5 B3 B6 F3 E17 D17 E16 C14 R9 O3 P3 O4 G5 D10 L16 C7 B7 D8 C9 D9
+ R16 ->    4066 (V: 44.95%) (LCB: 44.79%) (N: 16.15%) PV: R16 R17 S17 Q17 S15 F17 M16 N17 D16 D17 C15 B16 D15 E16 C17 B15 C13 C18 R6 R14 Q15
+ E16 ->    1010 (V: 45.40%) (LCB: 45.07%) (N:  2.57%) PV: E16 R16 C17 C3 C4 D3 E4 F2 C12 R3 R4 Q3 P4 P3 O3 O2 D17 L17 Q10 C10 C8 D8 C9
+ E17 ->     309 (V: 43.90%) (LCB: 43.54%) (N:  2.25%) PV: E17 R16 D15 C15 D14 C13 O16 P17 R6 D13 E13 E12 F12 E14 F13
+ Q16 ->      20 (V: 44.70%) (LCB: 41.97%) (N:  0.09%) PV: Q16 P17 Q15 Q17 R17 R18 P15 S17 R16 O15 O14
+ D16 ->      18 (V: 44.24%) (LCB: 42.35%) (N:  0.11%) PV: D16 D17 R17 R15 Q16 Q15 P17 O16
+ Q17 ->       9 (V: 42.64%) (LCB: 33.61%) (N:  0.11%) PV: Q17 P17 Q16 Q15 P15 R15 P18 O18 Q18
+26.9 average depth, 58 max depth
+49159 non leaf nodes, 1.21 average children
+
+59653 visits, 19751888 nodes
+
+>>
+>>
+Using OpenCL batch size of 5
+Using 10 thread(s).
+RNG seed: 17586334362458402960
+BLAS Core: Barcelona
+Detecting residual layers...v1...256 channels...40 blocks.
+Initializing OpenCL (autodetecting precision).
+Detected 1 OpenCL platforms.
+Platform version: OpenCL 3.0 CUDA 13.0.78
+Platform profile: FULL_PROFILE
+Platform name:    NVIDIA CUDA
+Platform vendor:  NVIDIA Corporation
+Device ID:     0
+Device name:   NVIDIA GeForce RTX 5080
+Device type:   GPU
+Device vendor: NVIDIA Corporation
+Device driver: 581.08
+Device speed:  2640 MHz
+Device cores:  84 CU
+Device score:  1130
+Selected platform: NVIDIA CUDA
+Selected device: NVIDIA GeForce RTX 5080
+with OpenCL 3.0 capability.
+Half precision compute support: No.
+Tensor Core support: Yes.
+OpenCL: using fp16/half or tensor core compute support.
+Loaded existing SGEMM tuning.
+Wavefront/Warp size: 32
+Max workgroup size: 1024
+Max workgroup dimensions: 1024 1024 64 
+Setting max tree size to 3736 MiB and cache size to 415 MiB.
+>>clear_board
+= 
+
+>>komi 7.5
+= 
+
+>>play black D4
+= 
+
+>>play white P16
+= 
+
+>>play black Q4
+= 
+
+Using OpenCL batch size of 5
+Using 10 thread(s).
+RNG seed: 1362438178429226481
+BLAS Core: Barcelona
+Detecting residual layers...v1...256 channels...40 blocks.
+Initializing OpenCL (autodetecting precision).
+Detected 1 OpenCL platforms.
+Platform version: OpenCL 3.0 CUDA 13.0.78
+Platform profile: FULL_PROFILE
+Platform name:    NVIDIA CUDA
+Platform vendor:  NVIDIA Corporation
+Device ID:     0
+Device name:   NVIDIA GeForce RTX 5080
+Device type:   GPU
+Device vendor: NVIDIA Corporation
+Device driver: 581.08
+Device speed:  2640 MHz
+Device cores:  84 CU
+Device score:  1130
+Selected platform: NVIDIA CUDA
+Selected device: NVIDIA GeForce RTX 5080
+with OpenCL 3.0 capability.
+Half precision compute support: No.
+Tensor Core support: Yes.
+OpenCL: using fp16/half or tensor core compute support.
+Loaded existing SGEMM tuning.
+Wavefront/Warp size: 32
+Max workgroup size: 1024
+Max workgroup dimensions: 1024 1024 64 
+Setting max tree size to 3736 MiB and cache size to 415 MiB.
+>>clear_board
+= 
+
+>>komi 7.5
+= 
+
+>>play black D4
+= 
+
+>>play white P16
+= 
+
+>>play black Q4
+= 
+

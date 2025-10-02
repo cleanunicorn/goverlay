@@ -1,0 +1,15 @@
+[project]
+name = "goverlay"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "lmstudio>=1.5.0",
+    "opencv-python>=4.12.0.88",
+    "pillow>=11.3.0",
+    "pyautogui>=0.9.54",
+    "pydantic>=2.11.9",
+    "pygetwindow>=0.0.9",
+    "ruff>=0.13.2",
+]
